@@ -1,2 +1,18 @@
-Welcome to the Test wiki!
-p. TestTestTestTestTest
+## Welcome to the Test wiki!
+1. Test
+2. Test
+3. Test
+
+### Test
+**test-test-test**
+``` java
+System.out.println("smth");
+```
+```
+### Generics. Примеры синтаксиса
+- List<String> students = new ArrayList<String>();
+- Map<Integer, String> indexToName = new HashMap<Ingeger, String>();
+- void printCollection (List<Integer> collection) { ... }
+- void orintCollection (List<?> collection) { ... }
+- void drawShape (List<Shape> shapes) { ... }
+- void drawShape (List<? extends Shape> shapes) { ... }
